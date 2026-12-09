@@ -1,0 +1,342 @@
+[
+  {
+    "路径": "移植工作区/目标类库/authlib-7.0.61.jar",
+    "来源": "https://libraries.minecraft.net/com/mojang/authlib/7.0.61/authlib-7.0.61.jar",
+    "SHA256": "09a152617bd23c86bf59db1f9ba82ede23ec8f691a824d6c5dec4f0175f82aa4"
+  },
+  {
+    "路径": "移植工作区/目标类库/azure-json-1.4.0.jar",
+    "来源": "https://libraries.minecraft.net/com/azure/azure-json/1.4.0/azure-json-1.4.0.jar",
+    "SHA256": "c50bc998cd1a6c689f8644b51c206217bf2da09d5b949e777490a60290cc3a0d"
+  },
+  {
+    "路径": "移植工作区/目标类库/blocklist-1.0.10.jar",
+    "来源": "https://libraries.minecraft.net/com/mojang/blocklist/1.0.10/blocklist-1.0.10.jar",
+    "SHA256": "830bfd639c8db49236bbd8e45d3a2b8c96c56ff654a10118654958a6235d4c44"
+  },
+  {
+    "路径": "移植工作区/目标类库/brigadier-1.3.10.jar",
+    "来源": "https://libraries.minecraft.net/com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar",
+    "SHA256": "c8ee4136e474ac7723ca2b432ec8d1a2bc88ef7d1ec57c314ba9e33cdc83dd75"
+  },
+  {
+    "路径": "移植工作区/目标类库/commons-codec-1.19.0.jar",
+    "来源": "https://libraries.minecraft.net/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar",
+    "SHA256": "5c3881e4f556855e9c532927ee0c9dfde94cc66760d5805c031a59887070af5f"
+  },
+  {
+    "路径": "移植工作区/目标类库/commons-compress-1.28.0.jar",
+    "来源": "https://libraries.minecraft.net/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar",
+    "SHA256": "e1522945218456f3649a39bc4afd70ce4bd466221519dba7d378f2141a4642ca"
+  },
+  {
+    "路径": "移植工作区/目标类库/commons-io-2.20.0.jar",
+    "来源": "https://libraries.minecraft.net/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar",
+    "SHA256": "df90bba0fe3cb586b7f164e78fe8f8f4da3f2dd5c27fa645f888100ccc25dd72"
+  },
+  {
+    "路径": "移植工作区/目标类库/commons-lang3-3.19.0.jar",
+    "来源": "https://libraries.minecraft.net/org/apache/commons/commons-lang3/3.19.0/commons-lang3-3.19.0.jar",
+    "SHA256": "32733ab4bc90b45b63eb72677d886961003fd4ed113e07b1028f9877cb2ac735"
+  },
+  {
+    "路径": "移植工作区/目标类库/datafixerupper-9.0.19.jar",
+    "来源": "https://libraries.minecraft.net/com/mojang/datafixerupper/9.0.19/datafixerupper-9.0.19.jar",
+    "SHA256": "9653a39cf5c4853cc98628d902dcb23ffeb2755122ecc563bde38c8f60c0b61e"
+  },
+  {
+    "路径": "移植工作区/目标类库/failureaccess-1.0.3.jar",
+    "来源": "https://libraries.minecraft.net/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar",
+    "SHA256": "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb"
+  },
+  {
+    "路径": "移植工作区/目标类库/fastutil-8.5.18.jar",
+    "来源": "https://libraries.minecraft.net/it/unimi/dsi/fastutil/8.5.18/fastutil-8.5.18.jar",
+    "SHA256": "9094ae67d01d0ad246f886f11ad557fc2e79c72cbf3feed83e1512a8ae90a74a"
+  },
+  {
+    "路径": "移植工作区/目标类库/gson-2.13.2.jar",
+    "来源": "https://libraries.minecraft.net/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar",
+    "SHA256": "dd0ce1b55a3ed2080cb70f9c655850cda86c206862310009dcb5e5c95265a5e0"
+  },
+  {
+    "路径": "移植工作区/目标类库/guava-33.5.0-jre.jar",
+    "来源": "https://libraries.minecraft.net/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar",
+    "SHA256": "1e301f0c52ac248b0b14fdc3d12283c77252d4d6f48521d572e7d8c4c2cc4ac7"
+  },
+  {
+    "路径": "移植工作区/目标类库/icu4j-77.1.jar",
+    "来源": "https://libraries.minecraft.net/com/ibm/icu/icu4j/77.1/icu4j-77.1.jar",
+    "SHA256": "b3640b9f416a4411fd33c59abbeea8fd57d024c23e1819bf9673220a97499fe3"
+  },
+  {
+    "路径": "移植工作区/目标类库/jna-5.17.0.jar",
+    "来源": "https://libraries.minecraft.net/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar",
+    "SHA256": "b3a9408e7c51e08ef0e3bfcc08f443f6ec0f6191ba8cd7c18d53d2b22e5bdbc0"
+  },
+  {
+    "路径": "移植工作区/目标类库/jna-platform-5.17.0.jar",
+    "来源": "https://libraries.minecraft.net/net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.jar",
+    "SHA256": "b7e3d46c87bad2eb409b0e704916bcd81206168e357312dfddd0e253679cd9e0"
+  },
+  {
+    "路径": "移植工作区/目标类库/joml-1.10.8.jar",
+    "来源": "https://libraries.minecraft.net/org/joml/joml/1.10.8/joml-1.10.8.jar",
+    "SHA256": "bf19510145178df82cd3bd37edd514c13f411531ec5545299fd3abcbc98fe7c2"
+  },
+  {
+    "路径": "移植工作区/目标类库/jopt-simple-5.0.4.jar",
+    "来源": "https://libraries.minecraft.net/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar",
+    "SHA256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28"
+  },
+  {
+    "路径": "移植工作区/目标类库/jorbis-0.0.17.jar",
+    "来源": "https://libraries.minecraft.net/org/jcraft/jorbis/0.0.17/jorbis-0.0.17.jar",
+    "SHA256": "e067f29a3701426b67ed973036949c6e58ca5bb53eef7240b2e71e286d252a9e"
+  },
+  {
+    "路径": "移植工作区/目标类库/jspecify-1.0.0.jar",
+    "来源": "https://libraries.minecraft.net/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+    "SHA256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+  },
+  {
+    "路径": "移植工作区/目标类库/jtracy-1.0.37.jar",
+    "来源": "https://libraries.minecraft.net/com/mojang/jtracy/1.0.37/jtracy-1.0.37.jar",
+    "SHA256": "8bb68d0b65e8eceb92de2bd1d9e1443a8c9a9dd1b5818a5e54870b0f8253672a"
+  },
+  {
+    "路径": "移植工作区/目标类库/log4j-api-2.25.2.jar",
+    "来源": "https://libraries.minecraft.net/org/apache/logging/log4j/log4j-api/2.25.2/log4j-api-2.25.2.jar",
+    "SHA256": "9fd66c9fe0bea06fa9666c147989a46cafaa92b4a88753697d3945cc43338cbb"
+  },
+  {
+    "路径": "移植工作区/目标类库/log4j-core-2.25.2.jar",
+    "来源": "https://libraries.minecraft.net/org/apache/logging/log4j/log4j-core/2.25.2/log4j-core-2.25.2.jar",
+    "SHA256": "e50db7701430ff907981850ef527a41d51a53dd0017f53a0860afcbab8570277"
+  },
+  {
+    "路径": "移植工作区/目标类库/log4j-slf4j2-impl-2.25.2.jar",
+    "来源": "https://libraries.minecraft.net/org/apache/logging/log4j/log4j-slf4j2-impl/2.25.2/log4j-slf4j2-impl-2.25.2.jar",
+    "SHA256": "faffe8c867d59f813fb4bd1edf5354bfe86125811a7c9b305e5d225da8e7ea54"
+  },
+  {
+    "路径": "移植工作区/目标类库/logging-1.6.11.jar",
+    "来源": "https://libraries.minecraft.net/com/mojang/logging/1.6.11/logging-1.6.11.jar",
+    "SHA256": "5d803eb7348a27468c6172daef2f0d77260dd63cde377ebfa73e36789ae8fcee"
+  },
+  {
+    "路径": "移植工作区/目标类库/lwjgl-3.3.3.jar",
+    "来源": "https://libraries.minecraft.net/org/lwjgl/lwjgl/3.3.3/lwjgl-3.3.3.jar",
+    "SHA256": "dc9c7b2d48e8396d68895f8902ffa01e46253de44dfe927533ff09457ebfeec4"
+  },
+  {
+    "路径": "移植工作区/目标类库/lwjgl-freetype-3.3.3.jar",
+    "来源": "https://libraries.minecraft.net/org/lwjgl/lwjgl-freetype/3.3.3/lwjgl-freetype-3.3.3.jar",
+    "SHA256": "e1a7ab07106349d9a8a68f6860b7b73b353c502b81e662aca77f931c6fdd3de8"
+  },
+  {
+    "路径": "移植工作区/目标类库/lwjgl-glfw-3.3.3.jar",
+    "来源": "https://libraries.minecraft.net/org/lwjgl/lwjgl-glfw/3.3.3/lwjgl-glfw-3.3.3.jar",
+    "SHA256": "bedc757fd2b1b255146db26b74b9cbd1fcf5644b89b47b104fa721c741604259"
+  },
+  {
+    "路径": "移植工作区/目标类库/lwjgl-jemalloc-3.3.3.jar",
+    "来源": "https://libraries.minecraft.net/org/lwjgl/lwjgl-jemalloc/3.3.3/lwjgl-jemalloc-3.3.3.jar",
+    "SHA256": "e99e31269e6678a4bfc62ef24c50a481c01cbdd004861ece9a59ba12768c6516"
+  },
+  {
+    "路径": "移植工作区/目标类库/lwjgl-openal-3.3.3.jar",
+    "来源": "https://libraries.minecraft.net/org/lwjgl/lwjgl-openal/3.3.3/lwjgl-openal-3.3.3.jar",
+    "SHA256": "ae0e82767cacf08921f578fba9d84753ddeb00ceada0510a2b4a882be28fbf95"
+  },
+  {
+    "路径": "移植工作区/目标类库/lwjgl-opengl-3.3.3.jar",
+    "来源": "https://libraries.minecraft.net/org/lwjgl/lwjgl-opengl/3.3.3/lwjgl-opengl-3.3.3.jar",
+    "SHA256": "5062da750e5f7ec89e27e8b67b7d40fa8c4b16890159e35f828116ce6c8eca1e"
+  },
+  {
+    "路径": "移植工作区/目标类库/lwjgl-stb-3.3.3.jar",
+    "来源": "https://libraries.minecraft.net/org/lwjgl/lwjgl-stb/3.3.3/lwjgl-stb-3.3.3.jar",
+    "SHA256": "0cff7aa46ea9d70fcc20857015293ea80fbf21adcac34600c84da9b81a44ca93"
+  },
+  {
+    "路径": "移植工作区/目标类库/lwjgl-tinyfd-3.3.3.jar",
+    "来源": "https://libraries.minecraft.net/org/lwjgl/lwjgl-tinyfd/3.3.3/lwjgl-tinyfd-3.3.3.jar",
+    "SHA256": "ee0515054ee19a3f4088426fee9d879eb2ee657b07e5064e4e2c851f6adcf14b"
+  },
+  {
+    "路径": "移植工作区/目标类库/lz4-java-1.8.1.jar",
+    "来源": "https://libraries.minecraft.net/at/yawk/lz4/lz4-java/1.8.1/lz4-java-1.8.1.jar",
+    "SHA256": "1de8ff91b90fba9d4896b8617ed3594c2e4390d321d5a92c34f80e62e406c1b0"
+  },
+  {
+    "路径": "移植工作区/目标类库/msal4j-1.23.1.jar",
+    "来源": "https://libraries.minecraft.net/com/microsoft/azure/msal4j/1.23.1/msal4j-1.23.1.jar",
+    "SHA256": "414d4fe3c66c7bb1a741014f352e5f0a8329172703e7fbb0020d232a8c8385b1"
+  },
+  {
+    "路径": "移植工作区/目标类库/netty-buffer-4.2.7.Final.jar",
+    "来源": "https://libraries.minecraft.net/io/netty/netty-buffer/4.2.7.Final/netty-buffer-4.2.7.Final.jar",
+    "SHA256": "b81613c8ed22b1cc39eccf2a28bd0c1d4561fb2e5e542061617ef4ce1d228bf5"
+  },
+  {
+    "路径": "移植工作区/目标类库/netty-codec-base-4.2.7.Final.jar",
+    "来源": "https://libraries.minecraft.net/io/netty/netty-codec-base/4.2.7.Final/netty-codec-base-4.2.7.Final.jar",
+    "SHA256": "6360415b7c87160afcde5e7d4946c35539b9f043e8166c91a7fff95cc6067d9f"
+  },
+  {
+    "路径": "移植工作区/目标类库/netty-codec-compression-4.2.7.Final.jar",
+    "来源": "https://libraries.minecraft.net/io/netty/netty-codec-compression/4.2.7.Final/netty-codec-compression-4.2.7.Final.jar",
+    "SHA256": "edd53ad34991804301a46571113d8ffb4d6f67e6d874674dafbb915724275cb3"
+  },
+  {
+    "路径": "移植工作区/目标类库/netty-codec-http-4.2.7.Final.jar",
+    "来源": "https://libraries.minecraft.net/io/netty/netty-codec-http/4.2.7.Final/netty-codec-http-4.2.7.Final.jar",
+    "SHA256": "2984dd38420a61c4dd68fcacc51ffc528eb46f73f7795cdafdb3a4d6fcb76862"
+  },
+  {
+    "路径": "移植工作区/目标类库/netty-common-4.2.7.Final.jar",
+    "来源": "https://libraries.minecraft.net/io/netty/netty-common/4.2.7.Final/netty-common-4.2.7.Final.jar",
+    "SHA256": "2345bc0ed5843fa57aa49eba67529485c3a1d420fcf0429324c8220c7a80e9a6"
+  },
+  {
+    "路径": "移植工作区/目标类库/netty-handler-4.2.7.Final.jar",
+    "来源": "https://libraries.minecraft.net/io/netty/netty-handler/4.2.7.Final/netty-handler-4.2.7.Final.jar",
+    "SHA256": "21d063409c12dbcec46d380c8856a0f7b6a5b68bb5f1d005eb065b4d64146cb3"
+  },
+  {
+    "路径": "移植工作区/目标类库/netty-resolver-4.2.7.Final.jar",
+    "来源": "https://libraries.minecraft.net/io/netty/netty-resolver/4.2.7.Final/netty-resolver-4.2.7.Final.jar",
+    "SHA256": "7e4d569867e6c08437fb21a220ea01c294b0e38f01149b683c895a1bcd928438"
+  },
+  {
+    "路径": "移植工作区/目标类库/netty-transport-4.2.7.Final.jar",
+    "来源": "https://libraries.minecraft.net/io/netty/netty-transport/4.2.7.Final/netty-transport-4.2.7.Final.jar",
+    "SHA256": "aadc6fb05c14fb789368ca3f854721549c72f6c0d81798bbccf9de1bb716892b"
+  },
+  {
+    "路径": "移植工作区/目标类库/netty-transport-classes-epoll-4.2.7.Final.jar",
+    "来源": "https://libraries.minecraft.net/io/netty/netty-transport-classes-epoll/4.2.7.Final/netty-transport-classes-epoll-4.2.7.Final.jar",
+    "SHA256": "4492948e6a7694398e5197cf15ed2e21d6662a739d010ae666fa276e7222853c"
+  },
+  {
+    "路径": "移植工作区/目标类库/netty-transport-classes-kqueue-4.2.7.Final.jar",
+    "来源": "https://libraries.minecraft.net/io/netty/netty-transport-classes-kqueue/4.2.7.Final/netty-transport-classes-kqueue-4.2.7.Final.jar",
+    "SHA256": "a3eb1c94ae1a6be9e1d1ec52c3f5c510a75b04b8ef1ea86b7e77b3f1287ae3cc"
+  },
+  {
+    "路径": "移植工作区/目标类库/netty-transport-native-epoll-4.2.7.Final-linux-aarch_64.jar",
+    "来源": "https://libraries.minecraft.net/io/netty/netty-transport-native-epoll/4.2.7.Final/netty-transport-native-epoll-4.2.7.Final-linux-aarch_64.jar",
+    "SHA256": "2f0c7309d7df48a88fb374c02cfb446e1a1e5fb597fb02d773c70ac07da2c268"
+  },
+  {
+    "路径": "移植工作区/目标类库/netty-transport-native-epoll-4.2.7.Final-linux-x86_64.jar",
+    "来源": "https://libraries.minecraft.net/io/netty/netty-transport-native-epoll/4.2.7.Final/netty-transport-native-epoll-4.2.7.Final-linux-x86_64.jar",
+    "SHA256": "7f395c8fdbe6990f7664408b57d919042401b893178fcba48bebf1a61bf78618"
+  },
+  {
+    "路径": "移植工作区/目标类库/netty-transport-native-kqueue-4.2.7.Final-osx-aarch_64.jar",
+    "来源": "https://libraries.minecraft.net/io/netty/netty-transport-native-kqueue/4.2.7.Final/netty-transport-native-kqueue-4.2.7.Final-osx-aarch_64.jar",
+    "SHA256": "7647a69558e3d49a352781c2ae81a97e16b442d7c6565a06b4ae0f15298489d5"
+  },
+  {
+    "路径": "移植工作区/目标类库/netty-transport-native-kqueue-4.2.7.Final-osx-x86_64.jar",
+    "来源": "https://libraries.minecraft.net/io/netty/netty-transport-native-kqueue/4.2.7.Final/netty-transport-native-kqueue-4.2.7.Final-osx-x86_64.jar",
+    "SHA256": "a29c08b6895746aaca796e72a429bc705f40267feb35f75cd8fbbcd4de6de99f"
+  },
+  {
+    "路径": "移植工作区/目标类库/netty-transport-native-unix-common-4.2.7.Final.jar",
+    "来源": "https://libraries.minecraft.net/io/netty/netty-transport-native-unix-common/4.2.7.Final/netty-transport-native-unix-common-4.2.7.Final.jar",
+    "SHA256": "736703b3f6d127e182f5be888b6e15732b0c08d6634e00725352a6a9d19974b2"
+  },
+  {
+    "路径": "移植工作区/目标类库/oshi-core-6.9.0.jar",
+    "来源": "https://libraries.minecraft.net/com/github/oshi/oshi-core/6.9.0/oshi-core-6.9.0.jar",
+    "SHA256": "b29ba9bce041e6ea822203d5b5a692660c87551241510ebc76eedffe684844c7"
+  },
+  {
+    "路径": "移植工作区/目标类库/patchy-2.2.10.jar",
+    "来源": "https://libraries.minecraft.net/com/mojang/patchy/2.2.10/patchy-2.2.10.jar",
+    "SHA256": "16d70e7968b45caffc81576268eb000f473fb60bf257182d3447dea8ec919d5a"
+  },
+  {
+    "路径": "移植工作区/目标类库/slf4j-api-2.0.17.jar",
+    "来源": "https://libraries.minecraft.net/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar",
+    "SHA256": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832"
+  },
+  {
+    "路径": "移植工作区/目标类库/text2speech-1.18.11.jar",
+    "来源": "https://libraries.minecraft.net/com/mojang/text2speech/1.18.11/text2speech-1.18.11.jar",
+    "SHA256": "587f08aa316ee4d6a9f39f77d3ba7d8a83425da53aa74938a1f034a4e3fc255f"
+  },
+  {
+    "路径": "02_来源与构建/client.jar",
+    "来源": "https://piston-data.mojang.com/v1/objects/ba2df812c2d12e0219c489c4cd9a5e1f0760f5bd/client.jar",
+    "SHA256": "1473c9489ac50fda3c435049a76a70d61a10b8610db27f5ba9d8756b686cd3bd"
+  },
+  {
+    "路径": "02_来源与构建/mappings.txt",
+    "来源": "https://piston-data.mojang.com/v1/objects/031a68bebf55d824f66d6573d8c752f0e1bf232a/client.txt",
+    "SHA256": "517799a8485e107e932dc1bd27c002b2d0b9207eb2396b685bcfe6c3321a9fbd"
+  },
+  {
+    "路径": "02_来源与构建/intermediary.jar",
+    "来源": "https://maven.fabricmc.net/net/fabricmc/intermediary/1.21.11/intermediary-1.21.11-v2.jar",
+    "SHA256": "f45b9530d0becae596fd48743e3ee1733cc2cdc69128cdb7d8d3571de163ab87"
+  },
+  {
+    "路径": "02_来源与构建/yarn.jar",
+    "来源": "https://maven.fabricmc.net/net/fabricmc/yarn/1.21.11+build.6/yarn-1.21.11+build.6-v2.jar",
+    "SHA256": "e8112359716235dc4fd7f0bd4a6162fd728e0d1067d9fa02f289edaaccd37718"
+  },
+  {
+    "路径": "02_来源与构建/Loader.jar",
+    "来源": "https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar",
+    "SHA256": "d0c5a082e07410aaff9de7ab196aa6b4236002870f9ba3ad5c1260fcce5110ad"
+  },
+  {
+    "路径": "02_来源与构建/annotations.jar",
+    "来源": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/26.0.2/annotations-26.0.2.jar",
+    "SHA256": "2037be378980d3ba9333e97955f3b2cde392aa124d04ca73ce2eee6657199297"
+  },
+  {
+    "路径": "02_来源与构建/asm-analysis.jar",
+    "来源": "https://maven.fabricmc.net/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+    "SHA256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc"
+  },
+  {
+    "路径": "02_来源与构建/asm-commons.jar",
+    "来源": "https://maven.fabricmc.net/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+    "SHA256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895"
+  },
+  {
+    "路径": "02_来源与构建/asm-tree.jar",
+    "来源": "https://maven.fabricmc.net/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+    "SHA256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b"
+  },
+  {
+    "路径": "02_来源与构建/asm-util.jar",
+    "来源": "https://maven.fabricmc.net/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+    "SHA256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c"
+  },
+  {
+    "路径": "02_来源与构建/asm.jar",
+    "来源": "https://maven.fabricmc.net/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+    "SHA256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb"
+  },
+  {
+    "路径": "移植工作区/gradle-cache/caches/modules-2/files-2.1/net.fabricmc/tiny-remapper/0.12.2/218327e5596d130afb930a03458dadc60a1b9d64/tiny-remapper-0.12.2.jar",
+    "来源": "https://maven.fabricmc.net/net/fabricmc/tiny-remapper/0.12.2/tiny-remapper-0.12.2.jar",
+    "SHA256": "4711c85628635e1410ac2ce816a952e02f83f81c2321a4a4beb6ad339410ccf5"
+  },
+  {
+    "路径": "移植工作区/gradle-cache/caches/modules-2/files-2.1/net.fabricmc/mapping-io/0.8.0/6e572f573c1fcd4916a5a3f457f2a8a950eb31b9/mapping-io-0.8.0.jar",
+    "来源": "https://maven.fabricmc.net/net/fabricmc/mapping-io/0.8.0/mapping-io-0.8.0.jar",
+    "SHA256": "cf137c7f9049a8d4c0ada8e765180462bf1cda42172300821229ac2d46b6548c"
+  },
+  {
+    "路径": "外部模组/fabric-api-0.141.6+1.21.11.jar",
+    "来源": "https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.141.6+1.21.11/fabric-api-0.141.6+1.21.11.jar",
+    "SHA256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f"
+  }
+]
